@@ -1,0 +1,6 @@
+{
+  "name": "Veritas AI",
+  "description": "Next-generation AI truth intelligence platform for verifying information, analyzing bias, and understanding context across text, images, and audio.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
